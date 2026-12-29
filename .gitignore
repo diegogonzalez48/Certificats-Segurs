@@ -1,0 +1,10 @@
+site/
+.venv/
+__pycache__/
+.cache/
+# Es generen: mai al repositori
+ca-*/
+webs/
+*.csr
+*.key
+.env
