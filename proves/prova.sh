@@ -32,7 +32,9 @@ amb() { demana --cert "$t/ca/emesos/$1.cadena.crt" --key "$t/ca/emesos/$1.key"; 
 [ "$(amb altre.empresa.lab)" = 403 ]; be "mTLS: certificat bo però sense permís, 403"
 $CA revoca "$t/ca" copies01.empresa.lab >/dev/null
 [ "$(amb copies01.empresa.lab)" = 200 ]; be "revocat però amb la llista vella: encara entra"
-cat "$t/ca/inter/revocats.crl" "$t/arrel.crl" > "$t/crl.pem"; nginx -c "$t/nginx.conf" -s reload; sleep 1
+# Fitxer nou i mv, no reescriure: Nginx (1.27.4 o posterior) reaprofita els objectes TLS si l'inode i la data no canvien
+cat "$t/ca/inter/revocats.crl" "$t/arrel.crl" > "$t/crl.nova"; mv "$t/crl.nova" "$t/crl.pem"
+nginx -c "$t/nginx.conf" -s reload; sleep 2
 [ "$(amb copies01.empresa.lab)" = 400 ]; be "revocat amb la llista nova: fora"
 nginx -c "$t/nginx.conf" -s stop
 
@@ -51,7 +53,8 @@ if [ "${1:-}" = --step ]; then
   export STEPPATH="$t/step"; echo contrasenya-de-prova > "$t/pw"
   step ca init --name "Lab" --dns ca.empresa.lab --dns localhost --address 127.0.0.1:9443 --provisioner admin --deployment-type standalone --password-file "$t/pw" >/dev/null 2>&1
   step ca provisioner add acme --type ACME >/dev/null 2>&1
-  step-ca "$t/step/config/ca.json" --password-file "$t/pw" > "$t/step.log" 2>&1 & pid=$!; sleep 4
+  step-ca "$t/step/config/ca.json" --password-file "$t/pw" > "$t/step.log" 2>&1 & pid=$!
+  for _ in $(seq 30); do step ca health --ca-url https://localhost:9443 --root "$t/step/certs/root_ca.crt" >/dev/null 2>&1 && break; sleep 1; done
   step ca certificate localhost "$t/s.crt" "$t/s.key" --provisioner admin --provisioner-password-file "$t/pw" --ca-url https://localhost:9443 --root "$t/step/certs/root_ca.crt" >/dev/null 2>&1
   h=$(( ( $(date -d "$(openssl x509 -in "$t/s.crt" -noout -enddate | cut -d= -f2)" +%s) - $(date +%s) ) / 3600 )); [ "$h" -ge 23 ] && [ "$h" -le 24 ]; be "step-ca: 24 h per defecte"
   step ca renew --force --ca-url https://localhost:9443 --root "$t/step/certs/root_ca.crt" "$t/s.crt" "$t/s.key" >/dev/null 2>&1; be "step-ca: renovació sense contrasenya"

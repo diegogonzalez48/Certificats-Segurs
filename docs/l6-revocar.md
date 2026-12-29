@@ -29,6 +29,13 @@ La nostra prova: vam revocar `copies01` i **va continuar entrant** fins que vam 
 !!! danger "🔒 I la CRL també caduca"
     Les nostres duren 30 dies. Si ningú en fa una de nova, Nginx rebutja **tothom**. Millor això que deixar entrar un revocat, però posa-la a la vigilància.
 
+!!! tip "Substitueix el fitxer, no el reescriguis"
+    Des de la 1.27.4, Nginx reaprofita en el `reload` els fitxers TLS que creu que no han canviat: ho mira per l'inode i la data. A les nostres proves amb Ubuntu 26.04, una llista reescrita dins del mateix segon **no es va tornar a llegir**, i el revocat continuava entrant. Escriu-la en un fitxer nou i fes `mv`:
+
+    ```bash
+    cat inter.crl arrel.crl > crl.nova && mv crl.nova crl.pem && sudo systemctl reload nginx
+    ```
+
 ## I si és la clau d'una CA?
 
 | Quina | Què toca fer |
