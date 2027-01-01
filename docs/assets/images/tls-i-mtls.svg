@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Qui ensenya el carnet</title>
+<desc id="d">A TLS normal només el servidor ensenya certificat i el client el comprova. A mTLS també el client n&#x27;ensenya, i el servidor comprova que l&#x27;ha signat la seva CA i que aquell nom té permís.</desc>
+<defs><marker id="f48606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#48606a"/></marker><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="f0b57a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b57a4"/></marker><marker id="fa34700" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a34700"/></marker></defs>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Qui ensenya el carnet</text>
+<rect x="28" y="62" width="360" height="214" rx="12" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="42" y="85" font-size="15" fill="#0b57a4" text-anchor="start" font-weight="700">TLS de cada dia</text>
+<rect x="72" y="133" width="40" height="27" rx="3" fill="#0b57a4"/><rect x="76" y="137" width="32" height="19" fill="#fff"/><path d="M88 160h8v5h7v4h-22v-4h7z" fill="#0b57a4"/>
+<text x="92" y="196" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Client</text>
+<rect x="302" y="128" width="44" height="13" rx="2.5" fill="#0b57a4"/><circle cx="338" cy="134.5" r="2.4" fill="#fff"/><rect x="308" y="133.2" width="16" height="2.6" fill="#fff"/>
+<rect x="302" y="143" width="44" height="13" rx="2.5" fill="#0b57a4"/><circle cx="338" cy="149.5" r="2.4" fill="#fff"/><rect x="308" y="148.2" width="16" height="2.6" fill="#fff"/>
+<rect x="302" y="158" width="44" height="13" rx="2.5" fill="#0b57a4"/><circle cx="338" cy="164.5" r="2.4" fill="#fff"/><rect x="308" y="163.2" width="16" height="2.6" fill="#fff"/>
+<text x="324" y="196" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Servidor</text>
+<polyline points="288,132 128,132" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round" marker-end="url(#f0b57a4)"/>
+<rect x="137.0" y="119.95" width="142" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#0b57a4" stroke-width="1.2"/>
+<text x="208" y="135.55" font-size="13" fill="#0b57a4" text-anchor="middle" font-weight="600">el meu certificat</text>
+<polyline points="128,172 288,172" fill="none" stroke="#48606a" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#f48606a)"/>
+<rect x="126.0" y="159.95" width="164" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#48606a" stroke-width="1.2"/>
+<text x="208" y="175.55" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">usuari i contrasenya</text>
+<text x="208" y="232" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">Una web, una botiga</text>
+<text x="208" y="254" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">el client no cal que en tingui cap</text>
+<rect x="412" y="62" width="360" height="214" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="426" y="85" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">mTLS: tots dos</text>
+<rect x="454" y="128" width="44" height="13" rx="2.5" fill="#00695c"/><circle cx="490" cy="134.5" r="2.4" fill="#fff"/><rect x="460" y="133.2" width="16" height="2.6" fill="#fff"/>
+<rect x="454" y="143" width="44" height="13" rx="2.5" fill="#00695c"/><circle cx="490" cy="149.5" r="2.4" fill="#fff"/><rect x="460" y="148.2" width="16" height="2.6" fill="#fff"/>
+<rect x="454" y="158" width="44" height="13" rx="2.5" fill="#00695c"/><circle cx="490" cy="164.5" r="2.4" fill="#fff"/><rect x="460" y="163.2" width="16" height="2.6" fill="#fff"/>
+<text x="476" y="196" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Client</text>
+<rect x="686" y="128" width="44" height="13" rx="2.5" fill="#00695c"/><circle cx="722" cy="134.5" r="2.4" fill="#fff"/><rect x="692" y="133.2" width="16" height="2.6" fill="#fff"/>
+<rect x="686" y="143" width="44" height="13" rx="2.5" fill="#00695c"/><circle cx="722" cy="149.5" r="2.4" fill="#fff"/><rect x="692" y="148.2" width="16" height="2.6" fill="#fff"/>
+<rect x="686" y="158" width="44" height="13" rx="2.5" fill="#00695c"/><circle cx="722" cy="164.5" r="2.4" fill="#fff"/><rect x="692" y="163.2" width="16" height="2.6" fill="#fff"/>
+<text x="708" y="196" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Servidor</text>
+<polyline points="672,132 512,132" fill="none" stroke="#00695c" stroke-width="3" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="521.0" y="119.95" width="142" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#00695c" stroke-width="1.2"/>
+<text x="592" y="135.55" font-size="13" fill="#00695c" text-anchor="middle" font-weight="600">el meu certificat</text>
+<polyline points="512,172 672,172" fill="none" stroke="#a34700" stroke-width="3" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<rect x="524.5" y="159.95" width="135" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#a34700" stroke-width="1.2"/>
+<text x="592" y="175.55" font-size="13" fill="#a34700" text-anchor="middle" font-weight="600">i aquest, el meu</text>
+<text x="592" y="232" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">Màquina amb màquina, VPN, Wi-Fi</text>
+<text x="592" y="254" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">no hi ha cap contrasenya per robar</text>
+<rect x="28" y="292" width="744" height="84" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="316" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">El servidor fa dues comprovacions: que l&#x27;ha signat la meva CA, i que aquest nom pot fer això.</text>
+<text x="44" y="338" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">La primera sola no n&#x27;hi ha prou: qualsevol amb un certificat de l&#x27;empresa hi entraria.</text>
+<text x="44" y="360" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Si es perd un equip, s&#x27;ha de revocar el seu. Sense algú que gestioni les baixes, no facis mTLS.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Renovar té tres passos, i tothom oblida el tercer</title>
+<desc id="d">Quan queda un terç de vida, es demana el certificat nou, es desa al disc i es diu al servei que el torni a llegir. Sense el tercer pas, el servei continua ensenyant el vell fins que caduca.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="fa34700" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a34700"/></marker></defs>
+<rect x="1" y="1" width="798" height="398" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Renovar té tres passos, i tothom oblida el tercer</text>
+<text x="28" y="76" font-size="14" fill="#48606a" text-anchor="start" font-weight="600">Un certificat de 90 dies</text>
+<rect x="28" y="86" width="494" height="34" rx="6" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<rect x="524" y="86" width="248" height="34" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<text x="275" y="108" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">60 dies: tot tranquil</text>
+<text x="648" y="108" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">últim terç: renova</text>
+<polyline points="523,148 523,124" fill="none" stroke="#a34700" stroke-width="3" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<rect x="28.0" y="151.0" width="163.5" height="70" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.8"/>
+<text x="109.75" y="182.25" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">1 · Demanar</text>
+<text x="109.75" y="201.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">step ca renew</text>
+<rect x="221.5" y="151.0" width="163.5" height="70" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.8"/>
+<text x="303.25" y="182.25" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">2 · Desar</text>
+<text x="303.25" y="201.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">.crt i .key</text>
+<polyline points="193.5,186 219.5,186" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="415.0" y="151.0" width="163.5" height="70" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.8"/>
+<text x="496.75" y="182.25" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">3 · Rellegir</text>
+<text x="496.75" y="201.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">systemctl reload</text>
+<polyline points="387.0,186 413.0,186" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="608.5" y="151.0" width="163.5" height="70" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="690.25" y="182.25" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Comprovar</text>
+<text x="690.25" y="201.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">des de fora</text>
+<polyline points="580.5,186 606.5,186" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="28" y="240" width="744" height="58" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.7"/>
+<circle cx="54" cy="269" r="13" fill="#b3261e"/><path d="M49 264l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="78" y="264" font-size="15" fill="#b3261e" text-anchor="start" font-weight="700">Sense el pas 3, el fitxer del disc és nou i el servei ensenya el vell.</text>
+<text x="78" y="285" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Ningú no se n&#x27;adona fins al dia que caduca.</text>
+<rect x="28" y="314" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="338" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Compta percentatge de vida, no dies: «renova als 60 dies» no serveix si el certificat en dura 64.</text>
+<text x="44" y="360" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">La comprovació bona és connectar-s&#x27;hi i llegir la data, no mirar el fitxer.</text>
+</svg>
