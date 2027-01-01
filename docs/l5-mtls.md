@@ -5,6 +5,8 @@
 
 ## Quan sí i quan no
 
+[![A TLS només ensenya certificat el servidor; a mTLS, tots dos](assets/images/tls-i-mtls.svg){ width="800" loading=lazy }](assets/images/tls-i-mtls.svg)
+
 | Sí | No |
 | --- | --- |
 | Un servidor que envia còpies a un altre | Clients d'una botiga |

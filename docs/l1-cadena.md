@@ -3,6 +3,8 @@
 !!! abstract "En 1 minut"
     El teu equip no coneix el servidor. Coneix unes quantes **arrels**. Si hi ha un camí de signatures des del certificat fins a una arrel seva, se'l creu.
 
+[![La CA arrel signa la intermèdia, la intermèdia els servidors, i el client només té l'arrel](assets/images/cadena-certificats.svg){ width="800" loading=lazy }](assets/images/cadena-certificats.svg)
+
 ## Tres pisos
 
 ```text

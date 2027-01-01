@@ -5,6 +5,8 @@
 
 ## Quan
 
+[![Demanar, desar i fer que el servei el rellegeixi quan en queda un terç de vida](assets/images/renovar-tres-passos.svg){ width="800" loading=lazy }](assets/images/renovar-tres-passos.svg)
+
 No comptis dies: compta **percentatge de vida**. Quan en queda un terç, es renova.
 
 | Durada | Renova quan en queden |
